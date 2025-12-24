@@ -1,0 +1,194 @@
+/* components/Home.css */
+
+.hero-section {
+  background: linear-gradient(135deg, #000f30 100%);
+  padding: 180px 0 120px;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.container-home {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Badge - build everything */
+.badge-build {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: #22c55e;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.5);
+}
+
+/* Main Title */
+.text-midnight_text {
+  font-size: 48px;
+  font-weight: revert;
+  line-height: 1.15;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.8rem;
+  }
+}
+
+/* Description */
+.hero-desc {
+  font-size: 1.3rem;
+  color: #cbd5e1;
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+/* Get Started Button */
+.btn-get-started {
+  background-color: #3699ff;
+  color: white;
+  font-weight: 600;
+  padding: 14px 32px;
+  border-radius: 50px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  /* box-shadow: 0 8px 25px rgba(54, 153, 255, 0.4); */
+}
+
+.btn-get-started:hover {
+  background-color: #000f30;
+  transform: translateY(-3px);
+  /* box-shadow: 0 12px 35px rgba(54, 153, 255, 0.5); */
+}
+
+/* Avatar Stack */
+.align-items-center .gap-4 {
+    padding-top: 50px !important;
+}
+
+.avatar-stack {
+  display: flex;
+  align-items: center;
+
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 4px solid #0f172a;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.avatar:not(:first-child) {
+  margin-left: -20px;
+}
+
+.avatar:hover {
+  transform: translateY(-5px);
+  z-index: 10;
+  transition: 0.3s ease;
+}
+
+/* Hero Image */
+.hero-image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.hero-image {
+  border-radius: 28px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+  max-width: 100%;
+  height: auto;
+  transform: perspective(1000px) rotateY(-5deg);
+  transition: transform 0.5s ease;
+}
+
+.hero-image:hover {
+  transform: perspective(1000px) rotateY(-2deg) translateY(-10px);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero-section {
+    padding: 140px 0 100px;
+    text-align: center;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .help-section {
+    justify-content: center;
+  }
+
+  .hero-image {
+    transform: none;
+    margin-top: 3rem;
+  }
+}
+
+/* ============================= */
+/* LIGHT MODE ONLY – HOME PAGE */
+/* ============================= */
+
+html:not(.dark) .hero-section {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  color: #020617;
+}
+
+html:not(.dark) .badge-build {
+  color: rgba(2, 6, 23, 0.6);
+}
+
+html:not(.dark) .text-midnight_text {
+  color: #020617;
+}
+
+html:not(.dark) .hero-desc {
+  color: #334155;
+}
+
+html:not(.dark) .btn-get-started {
+  background-color: #2563eb;
+  color: white;
+}
+
+html:not(.dark) .btn-get-started:hover {
+  background-color: #1e40af;
+}
+
+html:not(.dark) .avatar {
+  border-color: #e5e7eb;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+html:not(.dark) .dot {
+  background-color: #22c55e;
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.4);
+}
+
+html:not(.dark) .hero-image {
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+}

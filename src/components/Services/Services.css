@@ -1,0 +1,180 @@
+/* components/ServicesSection.css */
+
+.services-section {
+  background: linear-gradient(135deg, #000f30 100%);
+  padding: 140px 0;
+  text-align: center;
+}
+
+.container-services {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Badge */
+.green-dot {
+  width: 14px;
+  height: 14px;
+  background-color: #22c55e;
+  border-radius: 50%;
+  
+}
+
+.badge-text {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-transform: lowercase;
+}
+
+/* Title */
+.services-title {
+  font-size: 38px;
+  font-weight: bolder;
+  color: white;
+  line-height: 1.2;
+  max-width: 800px;
+  margin: 0 auto 5rem;
+}
+
+/* Service Card */
+.service-card {
+  background-color: #081738;
+  padding: 56px 28px;
+  border-radius: 16px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  
+}
+
+.service-card:hover {
+  transform: translateY(-16px);
+  background-color: #28354a;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.service-icon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  
+  opacity: 0.9;
+}
+
+.service-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  margin: 0 auto;
+  max-width: 200px;
+}
+
+.service-desc {
+  color: #94a3b8;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Link with Arrow */
+.service-link {
+  color: #3699ff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.service-link:hover {
+  color: #6eb8ff;
+}
+
+.service-link:hover .arrow-icon {
+  transform: translateX(8px);
+}
+
+.arrow-icon {
+  transition: transform 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .services-title {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-section {
+    padding: 100px 0;
+  }
+  .services-title {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+  }
+  .service-card {
+    padding: 40px 20px;
+  }
+}
+
+
+/* ================================= */
+/* LIGHT MODE ONLY – SERVICES */
+/* ================================= */
+
+html:not(.dark) .services-section {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+html:not(.dark) .badge-text {
+  color: #475569;
+}
+
+/* Title */
+html:not(.dark) .services-title {
+  color: #020617;
+}
+
+/* Service Card */
+html:not(.dark) .service-card {
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.08);
+}
+
+html:not(.dark) .service-card:hover {
+  background-color: #f1f5f9;
+  box-shadow: 0 20px 45px rgba(2, 6, 23, 0.12);
+}
+
+/* Icon */
+html:not(.dark) .service-icon {
+  opacity: 1;
+}
+
+/* Card Text */
+html:not(.dark) .service-card-title {
+  color: #020617;
+}
+
+html:not(.dark) .service-desc {
+  color: #475569;
+}
+
+/* Link */
+html:not(.dark) .service-link {
+  color: #2563eb;
+}
+
+html:not(.dark) .service-link:hover {
+  color: #1d4ed8;
+}

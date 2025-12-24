@@ -1,0 +1,312 @@
+/* Contact.css - Exact match for the screenshot (Dark Mode Version) */
+
+.contact-section {
+  background-color: #000f30; /* Deep navy */
+  padding: 100px 0;
+  overflow-x: hidden;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 60px;
+}
+
+@media (min-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+}
+
+/* Left Side - Contact Info */
+.contact-info {
+  color: white;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  background-color: #22c55e; /* Green */
+  border-radius: 50%;
+}
+
+.contact-info h2 {
+  font-size: 2.25rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 640px) {
+  .contact-info h2 {
+    font-size: 2.25rem;
+  }
+}
+
+.contact-details {
+  margin-bottom: 50px;
+  /* padding-bottom: 40px; */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contact-details .item {
+  margin-bottom: 30px;
+}
+
+.contact-details span {
+  display: block;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.contact-details p {
+  font-size: 18px;
+  color: white;
+  margin: 0;
+  font-weight: 500;
+}
+
+.trusted-by p {
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.trusted-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.trusted-logos img {
+  height: 24px;
+  opacity: 0.6;
+  filter: grayscale(100%) brightness(1.5);
+  transition: opacity 0.3s;
+}
+
+.trusted-logos img:hover {
+  opacity: 0.9;
+}
+
+/* Right Side - Form Card (Dark Version to match screenshot) */
+.form-wrapper {
+  position: relative;
+}
+
+.form-card {
+  background-color: #081738; /* Dark slate card */
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.form-card h2 {
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.name-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background-color: transparent; /* Dark input bg */
+  border: 1px solid #224767;
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: #cbd5e1; /* Light gray text */
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #94a3b8;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  background-color: #475569;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #224767;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  margin-top: 2px;
+  accent-color: #3b82f6; /* Blue when checked */
+}
+
+.checkbox-text {
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.checkbox-text a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.checkbox-text a:hover {
+  text-decoration: underline;
+}
+
+.submit-btn {
+  background-color: #2f73f2; /* Bright blue */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #0060f9;
+}
+
+/* ================================= */
+/* LIGHT MODE ONLY – CONTACT SECTION */
+/* ================================= */
+
+html:not(.dark) .contact-section {
+  background-color: #f8fafc;
+}
+
+/* Left side text */
+html:not(.dark) .contact-info {
+  color: #020617;
+}
+
+html:not(.dark) .status {
+  color: #475569;
+}
+
+html:not(.dark) .contact-info h2 {
+  color: #020617;
+}
+
+html:not(.dark) .contact-details {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+html:not(.dark) .contact-details span {
+  color: #64748b;
+}
+
+html:not(.dark) .contact-details p {
+  color: #020617;
+}
+
+html:not(.dark) .trusted-by p {
+  color: #64748b;
+}
+
+html:not(.dark) .trusted-logos img {
+  opacity: 0.7;
+  filter: grayscale(100%) brightness(0.9);
+}
+
+/* Right side card */
+html:not(.dark) .form-card {
+  background-color: #ffffff;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+html:not(.dark) .form-card h2 {
+  color: #020617;
+}
+
+/* Inputs */
+html:not(.dark) .contact-form input,
+html:not(.dark) .contact-form textarea {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #020617;
+}
+
+html:not(.dark) .contact-form input::placeholder,
+html:not(.dark) .contact-form textarea::placeholder {
+  color: #94a3b8;
+}
+
+html:not(.dark) .contact-form input:focus,
+html:not(.dark) .contact-form textarea:focus {
+  background-color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+/* Checkbox */
+html:not(.dark) .checkbox-group input[type="checkbox"] {
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+}
+
+html:not(.dark) .checkbox-text {
+  color: #475569;
+}
+
+html:not(.dark) .checkbox-text a {
+  color: #2563eb;
+}
+
+/* Submit button */
+html:not(.dark) .submit-btn {
+  background-color: #2563eb;
+}
+
+html:not(.dark) .submit-btn:hover {
+  background-color: #1d4ed8;
+}

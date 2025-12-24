@@ -1,0 +1,240 @@
+/* components/Footer.css */
+
+.footer-bg {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+.footer-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  padding-top: 50px;
+  color: white;
+  line-height: 1.2;
+}
+
+.btn-get-started,
+.btn-subscribe,
+.btn-template {
+  background-color: #3699ff;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-get-started:hover,
+.btn-subscribe:hover,
+.btn-template:hover {
+  background-color: #1e87f0;
+  transform: translateY(-2px);
+}
+
+.footer-title {
+  color: white;
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-label {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.footer-text {
+  color: white;
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+.footer-desc {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.social-icons i {
+  font-size: 1.4rem;
+  color: #94a3b8;
+  transition: color 0.3s ease;
+}
+
+.social-icons i:hover {
+  color: #3699ff;
+}
+
+.newsletter-input {
+  background-color: #1e293b !important;
+  border: none !important;
+  border-radius: 50px 0 0 50px !important;
+  padding: 14px 20px;
+  color: white !important;
+  font-size: 0.95rem;
+}
+
+.newsletter-input::placeholder {
+  color: #64748b;
+}
+
+.newsletter-input:focus {
+  box-shadow: none !important;
+  background-color: #334155 !important;
+}
+
+.btn-subscribe {
+  border-radius: 0 50px 50px 0 !important;
+  padding: 14px 24px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #1e293b;
+  background-color: #0b1324;
+}
+
+.footer-menu a {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.footer-menu a:hover {
+  color: white;
+}
+
+.copyright-text {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.copyright-text span {
+  color: white;
+  font-weight: 500;
+}
+
+.btn-template {
+  font-size: 0.9rem;
+  padding: 10px 20px;
+}
+
+/* Responsive Fix */
+@media (max-width: 992px) {
+  .footer-heading {
+    font-size: 2rem;
+  }
+}
+
+/* ================================= */
+/* LIGHT MODE ONLY – FOOTER */
+/* ================================= */
+
+html:not(.dark) .footer-bg {
+  background-color: #f8fafc;
+  color: #020617;
+}
+
+/* Heading */
+html:not(.dark) .footer-heading {
+  color: #020617;
+}
+
+/* Titles */
+html:not(.dark) .footer-title {
+  color: #020617;
+}
+
+/* Labels & descriptions */
+html:not(.dark) .footer-label,
+html:not(.dark) .footer-desc {
+  color: #475569;
+}
+
+html:not(.dark) .footer-text {
+  color: #020617;
+}
+
+/* Buttons (keep brand color) */
+html:not(.dark) .btn-get-started,
+html:not(.dark) .btn-subscribe,
+html:not(.dark) .btn-template {
+  background-color: #2563eb;
+}
+
+html:not(.dark) .btn-get-started:hover,
+html:not(.dark) .btn-subscribe:hover,
+html:not(.dark) .btn-template:hover {
+  background-color: #1d4ed8;
+}
+
+/* Social Icons */
+html:not(.dark) .social-icons i {
+  color: #475569;
+}
+
+html:not(.dark) .social-icons i:hover {
+  color: #2563eb;
+}
+
+/* Newsletter Input */
+html:not(.dark) .newsletter-input {
+  background-color: #ffffff !important;
+  color: #020617 !important;
+  border: 1px solid #cbd5f5 !important;
+}
+
+html:not(.dark) .newsletter-input::placeholder {
+  color: #64748b;
+}
+
+html:not(.dark) .newsletter-input:focus {
+  background-color: #ffffff !important;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25) !important;
+}
+
+/* Footer Bottom */
+html:not(.dark) .footer-bottom {
+  background-color: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Footer Menu */
+html:not(.dark) .footer-menu a {
+  color: #475569;
+}
+
+html:not(.dark) .footer-menu a:hover {
+  color: #020617;
+}
+
+/* Copyright */
+html:not(.dark) .copyright-text {
+  color: #64748b;
+}
+
+html:not(.dark) .copyright-text span {
+  color: #020617;
+}
+
+
+/* Default: show light logo, hide dark logo */
+.logo-dark {
+  display: none;
+}
+
+/* When dark mode is active */
+.dark .logo-light {
+  display: none;
+}
+
+.dark .logo-dark {
+  display: block;
+}
+
+/* Optional: size */
+.logo {
+  height: 42px;
+  cursor: pointer;
+}

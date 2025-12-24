@@ -1,0 +1,172 @@
+/* FIXED HEADER */
+.nav-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 96px;
+  background: linear-gradient(90deg, #000f30, #020f3a);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+/* Scroll effect */
+.nav-fixed.scrolled {
+  height: 80px;
+  background: #020b2d;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Container */
+.container-header {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo-wrapper {
+  cursor: pointer;
+}
+.logo-light {
+  height: 42px;
+}
+
+/* Navigation */
+.nav-menu {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-menu button {
+  background: none;
+  border: none;
+  color: #c7d2fe;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  padding: 6px 0;
+}
+
+/* Hover underline */
+.nav-menu button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #3699ff;
+  transition: width 0.3s ease;
+}
+
+.nav-menu button:hover::after {
+  width: 100%;
+}
+
+.nav-menu button:hover {
+  color: #ffffff;
+}
+
+/* IMPORTANT FIX */
+section {
+  scroll-margin-top: 96px;
+}
+
+/* Smooth scroll fallback */
+html {
+  scroll-behavior: smooth;
+}
+/* Theme Toggle Button */
+.theme-toggle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  margin-left: 20px;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Light mode styles */
+:root:not(.dark) body {
+  background: #f8fafc;
+  color: #020617;
+}
+
+/* Dark mode styles */
+.dark body {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* Header change on light mode */
+:root:not(.dark) .nav-fixed {
+  background: linear-gradient(90deg, #ffffff, #f1f5f9);
+}
+
+:root:not(.dark) .nav-menu button {
+  color: #020617;
+}
+
+:root:not(.dark) .nav-menu button:hover {
+  color: #2563eb;
+}
+
+
+/* Light Mode Styles */
+
+/* Header background in light mode */
+:root:not(.dark) .nav-fixed {
+  background: linear-gradient(90deg, #ffffff, #f1f5f9);
+}
+
+/* Navigation buttons color in light mode */
+:root:not(.dark) .nav-menu button {
+  color: #020617;
+}
+
+/* Navigation buttons hover color in light mode */
+:root:not(.dark) .nav-menu button:hover {
+  color: #2563eb;
+}
+
+/* Body background and text in light mode */
+:root:not(.dark) body {
+  background: #f8fafc;
+  color: #020617;
+}
+
+/* Default: show light logo, hide dark logo */
+.logo-dark {
+  display: none;
+}
+
+/* When dark mode is active */
+.dark .logo-light {
+  display: none;
+}
+
+.dark .logo-dark {
+  display: block;
+}
+
+/* Optional: size */
+.logo {
+  height: 42px;
+  cursor: pointer;
+}
